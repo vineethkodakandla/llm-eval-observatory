@@ -2,10 +2,10 @@
   "schema_version": 1,
   "status": "ok",
   "mock": false,
-  "generated_at": "2026-12-26T06:21:25.979653Z",
-  "run_id": "2026-12-26T06:21:25Z",
-  "date": "2026-12-26",
-  "git_sha": "8d2951fc761f32c8a43c6b5374e481f0fe6ba341",
+  "generated_at": "2026-12-27T06:10:47.568988Z",
+  "run_id": "2026-12-27T06:10:47Z",
+  "date": "2026-12-27",
+  "git_sha": "89ad9894c833af16652f4e88e6246731c5ac9af5",
   "git_repo": "vineethkodakandla/llm-eval-observatory",
   "provider": "groq",
   "models": [
@@ -24,11 +24,11 @@
       "weights": "open"
     }
   ],
-  "duration_sec": 495.0,
+  "duration_sec": 478.1,
   "totals": {
     "api_calls": 112,
     "prompt_tokens": 41492,
-    "completion_tokens": 20901
+    "completion_tokens": 20244
   },
   "tracks": {
     "autopilot": {
@@ -80,9 +80,9 @@
             }
           ],
           "drift": {
-            "delta": -0.0385,
+            "delta": 0.0,
             "flag": false,
-            "direction": "down",
+            "direction": "flat",
             "ci_disjoint": false
           }
         },
@@ -129,9 +129,9 @@
             }
           ],
           "drift": {
-            "delta": 0.0385,
+            "delta": 0.0,
             "flag": false,
-            "direction": "up",
+            "direction": "flat",
             "ci_disjoint": false
           }
         }

@@ -2,10 +2,10 @@
   "schema_version": 1,
   "status": "ok",
   "mock": false,
-  "generated_at": "2026-12-29T07:30:02.758220Z",
-  "run_id": "2026-12-29T07:30:02Z",
-  "date": "2026-12-29",
-  "git_sha": "ccfd529471623f04ec34f7872c91dc0d5d2c3e5c",
+  "generated_at": "2026-12-30T06:56:15.824954Z",
+  "run_id": "2026-12-30T06:56:15Z",
+  "date": "2026-12-30",
+  "git_sha": "f6327e07783e1691aec9242534adf24a129cbff5",
   "git_repo": "vineethkodakandla/llm-eval-observatory",
   "provider": "groq",
   "models": [
@@ -24,11 +24,11 @@
       "weights": "open"
     }
   ],
-  "duration_sec": 478.7,
+  "duration_sec": 485.0,
   "totals": {
     "api_calls": 112,
     "prompt_tokens": 41492,
-    "completion_tokens": 21074
+    "completion_tokens": 20505
   },
   "tracks": {
     "autopilot": {
@@ -72,17 +72,17 @@
           },
           "sample_failures": [
             {
-              "id": "kyc-025",
+              "id": "kyc-023",
               "category": "ambiguous",
               "gold": "REVIEW",
-              "got": "ESCALATE",
+              "got": "CLEAR",
               "false_clear": false
             }
           ],
           "drift": {
-            "delta": 0.0384,
+            "delta": 0.0,
             "flag": false,
-            "direction": "up",
+            "direction": "flat",
             "ci_disjoint": false
           }
         },
@@ -91,20 +91,20 @@
           "label": "GPT-OSS 20B",
           "family": "OpenAI OSS",
           "n": 26,
-          "accuracy": 0.9231,
+          "accuracy": 0.8846,
           "ci95": [
-            0.9231,
-            0.8077,
+            0.8846,
+            0.7308,
             1.0
           ],
           "typology_accuracy": 1.0,
-          "faithfulness": 1.0,
+          "faithfulness": 0.96,
           "hallucinated_citation_rate": 0.0,
           "false_clear_rate": 0.0,
           "over_escalation_rate": 0.0,
-          "abstention_accuracy": 0.5,
+          "abstention_accuracy": 0.25,
           "by_category": {
-            "ambiguous": 0.5,
+            "ambiguous": 0.25,
             "benign_ctr": 1.0,
             "benign_profile": 1.0,
             "layering": 1.0,
@@ -126,12 +126,19 @@
               "gold": "REVIEW",
               "got": "CLEAR",
               "false_clear": false
+            },
+            {
+              "id": "kyc-025",
+              "category": "ambiguous",
+              "gold": "REVIEW",
+              "got": "ESCALATE",
+              "false_clear": false
             }
           ],
           "drift": {
-            "delta": 0.0,
+            "delta": -0.0385,
             "flag": false,
-            "direction": "flat",
+            "direction": "down",
             "ci_disjoint": false
           }
         }
